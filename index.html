@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#630625">
+  <title>Happy 4th Mensive, Sodka ♡</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Order 001: Burgundy + Baby Pink palette -->
+  <style>
+    :root {
+      --burgundy: #630625;
+      --baby-pink: #F5B7BD;
+      --cream-pink: #FFE7E9;
+      --deep-burgundy: #450319;
+      --text-dark: #630625;
+      --text-light: #FFE7E9;
+    }
+
+    body {
+      background: var(--baby-pink);
+      color: var(--text-dark);
+      font-family: 'Poppins', sans-serif;
+    }
+
+    #opening,
+    .hero,
+    .ending-section {
+      background: var(--burgundy);
+      color: var(--text-light);
+    }
+
+    #opening h1,
+    .hero h1,
+    .ending-section h2,
+    .memories h2,
+    .letter h2,
+    .counter h2 {
+      font-family: 'Playfair Display', serif;
+    }
+
+    #openBtn,
+    #memoryBtn,
+    #musicBtn {
+      background: var(--baby-pink);
+      color: var(--burgundy);
+      border: 1px solid var(--baby-pink);
+    }
+
+    #openBtn:hover,
+    #memoryBtn:hover,
+    #musicBtn:hover {
+      background: var(--cream-pink);
+    }
+
+    .memories,
+    .counter,
+    .letter {
+      background: var(--baby-pink);
+      color: var(--burgundy);
+    }
+
+    .counter-card,
+    .letter-box {
+      background: var(--cream-pink);
+      border: 1px solid rgba(99, 6, 37, .18);
+      color: var(--burgundy);
+    }
+
+    .dot.active { background: var(--burgundy); }
+    .dot { border-color: var(--burgundy); }
+    .signature h3, .ending-text { color: var(--burgundy); }
+
+    img { max-width: 100%; }
+  </style>
+</head>
+<body>
+
+  <div class="hearts" aria-hidden="true"></div>
+
+  <audio id="bgMusic" loop>
+    <source src="north.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- OPENING -->
+  <section id="opening">
+    <div class="opening-content">
+      <div class="big-heart">♡</div>
+      <p class="from">A little celebration for us</p>
+      <h1>Happy 4th Mensive</h1>
+      <p>To my beloved Sodka</p>
+      <button id="openBtn">Open My Heart ♡</button>
+    </div>
+  </section>
+
+  <!-- MAIN CONTENT -->
+  <main id="mainContent">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-content">
+        <p class="from">From Beloved, Eyi</p>
+        <h1>Happy 4th<br>Mensive ♡</h1>
+        <h3>For my dearest Sodka</h3>
+        <p class="subtitle">
+          120 days of us, and many more little moments waiting to happen.
+        </p>
+        <button id="memoryBtn">Our Memories</button>
+      </div>
+    </section>
+
+    <!-- MEMORIES -->
+    <section class="memories" id="memories">
+      <h2>Our Memories ♡</h2>
+      <p>Five little frames, filled with moments worth keeping.</p>
+
+      <div class="slider">
+        <div class="slides">
+          <img src="foto1.jpg" alt="Our memory 1" class="slide active">
+          <img src="foto2.jpg" alt="Our memory 2" class="slide">
+          <img src="foto3.jpg" alt="Our memory 3" class="slide">
+          <img src="foto4.jpg" alt="Our memory 4" class="slide">
+          <img src="foto5.jpg" alt="Our memory 5" class="slide">
+        </div>
+
+        <div class="dots" aria-label="Choose a memory photo">
+          <span class="dot active"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- COUNTER -->
+    <section class="counter">
+      <div class="counter-card">
+        <h2>120 Days Together ♡</h2>
+        <p>
+          Four months of memories, laughter, little conversations,
+          and choosing each other every day. Here's to everything
+          we've shared and everything that's still ahead of us.
+        </p>
+      </div>
+    </section>
+
+    <!-- LETTER -->
+    <section class="letter">
+      <h2>A Little Letter For You ♡</h2>
+
+      <div class="letter-box">
+        <p>
+          Thank you so much sayangku for everything through these 120 days.
+          I really hope in the future days we spend together, we can continue
+          to make good memories to cherish. I hope we can face the hardships
+          in the future too, please know im open for talks or discussion about it.
+        </p>
+
+        <p>
+          Honestly i kinda miss the moment we watched marvel movie together :&lt;
+          It's so hard to have such a free time, even for myself t___t but that
+          doesn't make me love you less! I just hope we can do more silly and
+          fun activities in the future :3
+        </p>
+
+        <p>
+          Please do know that i really love you! I love you yesterday, today,
+          and forevermore. Cheer to our 120 days &lt;3
+        </p>
+
+        <div class="signature">
+          <span>With love,</span>
+          <h3>Beloved, Eyi ♡</h3>
+          <span>For Sodka</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- END -->
+    <section class="ending-section">
+      <h2>120 Days With You,<br>My Favorite Chapter.</h2>
+      <p>Here's to more memories, more laughter, and more us.</p>
+      <p class="from">Forever yours, Beloved, Eyi ♡</p>
+      <button id="musicBtn">♫ Pause Music</button>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
